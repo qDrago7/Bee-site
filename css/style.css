@@ -1,0 +1,119 @@
+* {
+    box-sizing: border-box;
+}
+
+.wrapper {
+    width: 1000px;
+    margin: 30px auto;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+header {
+    background-color: orange;
+    height: 50px;
+}
+
+.block {
+    text-align: left;
+    background-color: orange;
+}
+
+.sitename {
+    background-color: orange;   
+    margin: 0px 20px 20px 20px;
+    padding: 20px 20px 20px 20px;
+    font: 20px Arial;
+    text-align: left;
+}
+
+.active {
+    color: white;
+    margin: 0px 20px 0px 0px;
+}
+
+.passive {
+    margin: 0px 20px 0px 0px;
+    color: white;
+    text-decoration: none;
+}
+
+.container {
+    display: flex;
+    font-size: 20px;
+}
+
+.fimg {
+    width: 560px;
+}
+
+main {
+    width: 600px;
+    padding: 20px;
+}
+
+.right {
+    width: 400px;
+    padding: 20px;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th {
+    background-color:  rgb(235,235,235);
+}
+
+td,th {
+    border: 2px solid black;
+    width: 200px;
+    text-align: center;
+    font-size: 15px;
+    padding: 10px;
+}
+
+footer {
+    padding: 30px 0;
+    text-align: center;
+}
+
+nav a {
+    padding: 10px;
+    color: blue;
+    text-decoration: none;
+    font: 15px Arial;
+}
+
+nav a:hover, nav a.active {
+    color: red;
+    text-decoration: underline;
+}
+
+main h1 {
+    font: 20px "Times New Roman";
+}
+
+main p {
+    margin: 10px 0;
+    text-align: justify;
+    font: 15px Arial
+}
+
+.right p {
+    margin: 10px 0;
+    text-align: justify;
+    font: 15px Arial
+}
+
+.right h2 {
+    font: 20px "Times New Roman";
+    margin: 25px 0px 25px 0px;
+}
+
+footer {
+    background-color: orange;
+    color: white;
+}
